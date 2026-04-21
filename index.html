@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	<link rel="stylesheet" href="style.css">
+	<title>Weather App</title>
+</head>
+<body>
+	<form id="form">
+		<div class="input_box">
+			
+		<input type="text" id="cityName" placeholder="Search...">
+		
+		<button type="submit"><i class="fas fa-magnifying-glass"></i></button>
+		
+		</div>
+	</form>
+	
+	<div class="place_name">
+		<p id="infoBox"></p>
+		<h1 id="CityHeader"></h1>
+	</div>
+	
+<!-- top section -->
+<section class="top_container">
+	<div class="top_part">
+		
+				<div class="right_part">
+			
+			<div class="temperature_box">
+				<p id="temperature">0</p>
+
+			</div>
+			
+			<div class="feel_like_temp">
+				<p class="feelLike">Feels like</p>
+				<p class="displayData" id="feelLike"></p>
+			</div>
+		</div>
+		<div class="left_part">
+			<div class="weatherIconBox">
+				<i id="weatherIcon" class=""></i>
+			</div>
+			
+			<div class="weatherType">
+				<p id="weatherCondition"></p>
+			</div>
+		</div>
+	</div>
+	
+
+</section>
+
+<!-- bottom section -->
+<section class="bottom_container">
+	<h2 class="header_text">Additional Details</h2>
+	
+	<div class="boxes">
+		
+		<div class="box">
+			<i class="fas fa-compress-arrows-alt"></i>
+			<div class="names">
+				<p class="weather_details_name">Air pressure</p>
+				<p class="displayData" id="pressure"></p>
+			</div>
+		</div>
+		
+		<div class="box">
+			<i class="fa-solid fa-droplet"></i>
+			<div class="names">
+				<p class="weather_details_name">Humidity</p>
+				<p class="displayData" id="humidity"></p>
+			</div>
+		</div>
+	</div>
+	
+	<div class="boxes">
+		
+		<div class="box">
+			<i class="fa-solid fa-wind"></i>
+			<div class="names">
+				<p class="weather_details_name">Wind</p>
+				<p class="displayData" id="wind"></p>
+			</div>
+		</div>
+		
+		<div class="box">
+			<i class="fa-solid fa-eye"></i>
+			<div class="names">
+				<p class="weather_details_name">Visibility</p>
+				<p class="displayData" id="visibility"></p>
+			</div>
+		</div>
+	</div>
+	
+	<div class="boxes">
+		
+		<div class="box">
+			<i class="fas fa-sun"></i>
+			<div class="names">
+				<p class="weather_details_name">Sunrise</p>
+				<p class="displayData" id="sunrise"></p>
+			</div>
+		</div>
+		
+		<div class="box">
+			<i class="fas fa-moon"></i>
+			<div class="names">
+				<p class="weather_details_name">Sunset</p>
+				<p class="displayData" id="sunset"></p>
+			</div>
+		</div>
+	</div>
+</section>
+	
+	
+	<script src="main.js"></script>
+</body>
+</html>
